@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-17T01:15:12.990Z",
+  "generatedAt": "2026-12-17T23:18:02.943Z",
   "sources": [
     {
       "id": "entertainment-earth",
@@ -37,7 +37,7 @@
       "ok": true,
       "listings": 85,
       "withListingDate": 0,
-      "lastSuccess": "2026-12-17T01:15:12.990Z",
+      "lastSuccess": "2026-12-17T23:18:02.943Z",
       "bootstrap": false
     },
     {
@@ -49,7 +49,7 @@
       "ok": true,
       "listings": 60,
       "withListingDate": 0,
-      "lastSuccess": "2026-12-17T01:15:12.990Z",
+      "lastSuccess": "2026-12-17T23:18:02.943Z",
       "bootstrap": false
     },
     {
@@ -61,7 +61,7 @@
       "ok": true,
       "listings": 98,
       "withListingDate": 0,
-      "lastSuccess": "2026-12-17T01:15:12.990Z",
+      "lastSuccess": "2026-12-17T23:18:02.943Z",
       "bootstrap": false
     }
   ],
@@ -895,6 +895,102 @@
       "baseline": true,
       "previousAvailability": "out-of-stock",
       "availabilityChangedAt": "2026-11-06",
+      "restockedAt": null
+    },
+    {
+      "id": "funko-90808",
+      "name": "Pop! Atlas (Toy Story 5)",
+      "manufacturer": "Funko",
+      "makerKey": "funko",
+      "line": "Pop!",
+      "license": null,
+      "category": "vinyl-figure",
+      "sku": "90808",
+      "releaseDate": "2026-06-19",
+      "releaseWindow": null,
+      "preorderDate": null,
+      "arrivalDate": null,
+      "announcedDate": null,
+      "announcedBy": null,
+      "announcementKind": null,
+      "availability": "in-stock",
+      "price": 19.99,
+      "currency": "USD",
+      "limitedRunSize": 9500,
+      "exclusive": null,
+      "isReissue": false,
+      "onNewReleasesPage": false,
+      "sourceIds": [
+        "funko"
+      ],
+      "offers": [
+        {
+          "sourceId": "funko",
+          "seller": "Funko Shop",
+          "kind": "manufacturer",
+          "url": "https://funko.com/pop-atlas-toy-story-5/90808.html",
+          "price": 19.99,
+          "currency": "USD",
+          "availability": "in-stock",
+          "listedDate": null,
+          "listingKind": null
+        }
+      ],
+      "url": "https://funko.com/pop-atlas-toy-story-5/90808.html",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "firstSeenByShelfLedger": "2026-12-17",
+      "baseline": false,
+      "previousAvailability": null,
+      "availabilityChangedAt": null,
+      "restockedAt": null
+    },
+    {
+      "id": "funko-90740",
+      "name": "Pop! Mr. Arnold with Pop! Protector",
+      "manufacturer": "Funko",
+      "makerKey": "funko",
+      "line": "Pop!",
+      "license": null,
+      "category": "vinyl-figure",
+      "sku": "90740",
+      "releaseDate": "2026-06-26",
+      "releaseWindow": null,
+      "preorderDate": null,
+      "arrivalDate": null,
+      "announcedDate": null,
+      "announcedBy": null,
+      "announcementKind": null,
+      "availability": "out-of-stock",
+      "price": 24.99,
+      "currency": "USD",
+      "limitedRunSize": 5000,
+      "exclusive": null,
+      "isReissue": false,
+      "onNewReleasesPage": false,
+      "sourceIds": [
+        "funko"
+      ],
+      "offers": [
+        {
+          "sourceId": "funko",
+          "seller": "Funko Shop",
+          "kind": "manufacturer",
+          "url": "https://funko.com/pop-mr.-arnold-with-pop-protector/90740.html",
+          "price": 24.99,
+          "currency": "USD",
+          "availability": "out-of-stock",
+          "listedDate": null,
+          "listingKind": null
+        }
+      ],
+      "url": "https://funko.com/pop-mr.-arnold-with-pop-protector/90740.html",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "firstSeenByShelfLedger": "2026-12-17",
+      "baseline": false,
+      "previousAvailability": null,
+      "availabilityChangedAt": null,
       "restockedAt": null
     },
     {
@@ -28546,54 +28642,6 @@
       "restockedAt": null
     },
     {
-      "id": "funko-96842",
-      "name": "Pop! Andy Cohen",
-      "manufacturer": "Funko",
-      "makerKey": "funko",
-      "line": "Pop!",
-      "license": null,
-      "category": "vinyl-figure",
-      "sku": "96842",
-      "releaseDate": null,
-      "releaseWindow": null,
-      "preorderDate": null,
-      "arrivalDate": null,
-      "announcedDate": null,
-      "announcedBy": null,
-      "announcementKind": null,
-      "availability": "in-stock",
-      "price": 14.99,
-      "currency": "USD",
-      "limitedRunSize": null,
-      "exclusive": "Funko Shop exclusive",
-      "isReissue": false,
-      "onNewReleasesPage": false,
-      "sourceIds": [
-        "funko"
-      ],
-      "offers": [
-        {
-          "sourceId": "funko",
-          "seller": "Funko Shop",
-          "kind": "manufacturer",
-          "url": "https://funko.com/pop-andy-cohen/96842.html",
-          "price": 14.99,
-          "currency": "USD",
-          "availability": "in-stock",
-          "listedDate": null,
-          "listingKind": null
-        }
-      ],
-      "url": "https://funko.com/pop-andy-cohen/96842.html",
-      "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
-      "firstSeenByShelfLedger": "2026-12-17",
-      "baseline": false,
-      "previousAvailability": null,
-      "availabilityChangedAt": null,
-      "restockedAt": null
-    },
-    {
       "id": "funko-93405",
       "name": "Pop! Art Covers Goku Genki-Dama",
       "manufacturer": "Funko",
@@ -28930,54 +28978,6 @@
       "restockedAt": null
     },
     {
-      "id": "funko-90733",
-      "name": "Pop! Denethor",
-      "manufacturer": "Funko",
-      "makerKey": "funko",
-      "line": "Pop!",
-      "license": null,
-      "category": "vinyl-figure",
-      "sku": "90733",
-      "releaseDate": null,
-      "releaseWindow": null,
-      "preorderDate": null,
-      "arrivalDate": null,
-      "announcedDate": null,
-      "announcedBy": null,
-      "announcementKind": null,
-      "availability": "in-stock",
-      "price": 19.99,
-      "currency": "USD",
-      "limitedRunSize": null,
-      "exclusive": null,
-      "isReissue": false,
-      "onNewReleasesPage": false,
-      "sourceIds": [
-        "funko"
-      ],
-      "offers": [
-        {
-          "sourceId": "funko",
-          "seller": "Funko Shop",
-          "kind": "manufacturer",
-          "url": "https://funko.com/pop-denethor/90733.html",
-          "price": 19.99,
-          "currency": "USD",
-          "availability": "in-stock",
-          "listedDate": null,
-          "listingKind": null
-        }
-      ],
-      "url": "https://funko.com/pop-denethor/90733.html",
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
-      "firstSeenByShelfLedger": "2026-12-01",
-      "baseline": false,
-      "previousAvailability": "in-stock",
-      "availabilityChangedAt": "2026-12-03",
-      "restockedAt": "2026-12-03"
-    },
-    {
       "id": "funko-94792",
       "name": "Pop! Diego (Boiling Point)",
       "manufacturer": "Funko",
@@ -29070,6 +29070,54 @@
       "firstSeenByShelfLedger": "2026-12-05",
       "baseline": false,
       "previousAvailability": "pre-order",
+      "availabilityChangedAt": null,
+      "restockedAt": null
+    },
+    {
+      "id": "funko-94868",
+      "name": "Pop! Eren Jaeger (Attack Titan Form) (Glow)",
+      "manufacturer": "Funko",
+      "makerKey": "funko",
+      "line": "Pop!",
+      "license": null,
+      "category": "vinyl-figure",
+      "sku": "94868",
+      "releaseDate": null,
+      "releaseWindow": null,
+      "preorderDate": null,
+      "arrivalDate": null,
+      "announcedDate": null,
+      "announcedBy": null,
+      "announcementKind": null,
+      "availability": "in-stock",
+      "price": 14.99,
+      "currency": "USD",
+      "limitedRunSize": null,
+      "exclusive": "Funko Shop exclusive",
+      "isReissue": false,
+      "onNewReleasesPage": false,
+      "sourceIds": [
+        "funko"
+      ],
+      "offers": [
+        {
+          "sourceId": "funko",
+          "seller": "Funko Shop",
+          "kind": "manufacturer",
+          "url": "https://funko.com/pop-eren-jaeger-attack-titan-form-glow/94868.html",
+          "price": 14.99,
+          "currency": "USD",
+          "availability": "in-stock",
+          "listedDate": null,
+          "listingKind": null
+        }
+      ],
+      "url": "https://funko.com/pop-eren-jaeger-attack-titan-form-glow/94868.html",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "firstSeenByShelfLedger": "2026-12-17",
+      "baseline": false,
+      "previousAvailability": null,
       "availabilityChangedAt": null,
       "restockedAt": null
     },
@@ -29261,7 +29309,7 @@
       "lastSeen": "2026-12-17",
       "firstSeenByShelfLedger": "2026-12-17",
       "baseline": false,
-      "previousAvailability": null,
+      "previousAvailability": "out-of-stock",
       "availabilityChangedAt": null,
       "restockedAt": null
     },
@@ -29357,7 +29405,7 @@
       "lastSeen": "2026-12-17",
       "firstSeenByShelfLedger": "2026-12-17",
       "baseline": false,
-      "previousAvailability": null,
+      "previousAvailability": "out-of-stock",
       "availabilityChangedAt": null,
       "restockedAt": null
     },
@@ -29698,54 +29746,6 @@
       "restockedAt": null
     },
     {
-      "id": "funko-90775",
-      "name": "Pop! Mephiles with Pop! Protector",
-      "manufacturer": "Funko",
-      "makerKey": "funko",
-      "line": "Pop!",
-      "license": null,
-      "category": "vinyl-figure",
-      "sku": "90775",
-      "releaseDate": null,
-      "releaseWindow": null,
-      "preorderDate": null,
-      "arrivalDate": null,
-      "announcedDate": null,
-      "announcedBy": null,
-      "announcementKind": null,
-      "availability": "out-of-stock",
-      "price": 29.99,
-      "currency": "USD",
-      "limitedRunSize": null,
-      "exclusive": null,
-      "isReissue": false,
-      "onNewReleasesPage": false,
-      "sourceIds": [
-        "funko"
-      ],
-      "offers": [
-        {
-          "sourceId": "funko",
-          "seller": "Funko Shop",
-          "kind": "manufacturer",
-          "url": "https://funko.com/pop-mephiles-with-pop-protector/90775.html",
-          "price": 29.99,
-          "currency": "USD",
-          "availability": "out-of-stock",
-          "listedDate": null,
-          "listingKind": null
-        }
-      ],
-      "url": "https://funko.com/pop-mephiles-with-pop-protector/90775.html",
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17",
-      "firstSeenByShelfLedger": "2026-12-01",
-      "baseline": false,
-      "previousAvailability": "out-of-stock",
-      "availabilityChangedAt": null,
-      "restockedAt": null
-    },
-    {
       "id": "funko-97832",
       "name": "Pop! Michael Jordan (Tune Squad Uniform)",
       "manufacturer": "Funko",
@@ -29933,7 +29933,7 @@
       "lastSeen": "2026-12-17",
       "firstSeenByShelfLedger": "2026-12-17",
       "baseline": false,
-      "previousAvailability": null,
+      "previousAvailability": "out-of-stock",
       "availabilityChangedAt": null,
       "restockedAt": null
     },
@@ -30077,7 +30077,7 @@
       "lastSeen": "2026-12-17",
       "firstSeenByShelfLedger": "2026-12-17",
       "baseline": false,
-      "previousAvailability": null,
+      "previousAvailability": "out-of-stock",
       "availabilityChangedAt": null,
       "restockedAt": null
     },
@@ -30125,7 +30125,7 @@
       "lastSeen": "2026-12-17",
       "firstSeenByShelfLedger": "2026-12-17",
       "baseline": false,
-      "previousAvailability": null,
+      "previousAvailability": "out-of-stock",
       "availabilityChangedAt": null,
       "restockedAt": null
     },
@@ -30365,7 +30365,7 @@
       "lastSeen": "2026-12-17",
       "firstSeenByShelfLedger": "2026-12-17",
       "baseline": false,
-      "previousAvailability": null,
+      "previousAvailability": "out-of-stock",
       "availabilityChangedAt": null,
       "restockedAt": null
     },
