@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-23T00:06:53.240Z",
+  "generatedAt": "2026-12-23T23:55:57.533Z",
   "sources": [
     {
       "id": "entertainment-earth",
@@ -35,9 +35,9 @@
       "homepage": "https://funko.com/",
       "url": "https://funko.com/new-featured/new-releases/",
       "ok": true,
-      "listings": 87,
+      "listings": 88,
       "withListingDate": 0,
-      "lastSuccess": "2026-12-23T00:06:53.240Z",
+      "lastSuccess": "2026-12-23T23:55:57.533Z",
       "bootstrap": false
     },
     {
@@ -49,7 +49,7 @@
       "ok": true,
       "listings": 60,
       "withListingDate": 0,
-      "lastSuccess": "2026-12-23T00:06:53.240Z",
+      "lastSuccess": "2026-12-23T23:55:57.533Z",
       "bootstrap": false
     },
     {
@@ -61,7 +61,7 @@
       "ok": true,
       "listings": 98,
       "withListingDate": 0,
-      "lastSuccess": "2026-12-23T00:06:53.240Z",
+      "lastSuccess": "2026-12-23T23:55:57.533Z",
       "bootstrap": false
     }
   ],
@@ -127,7 +127,7 @@
       "coveredVia": "The unfiltered BigBadToyStore listing is read."
     }
   ],
-  "releaseCount": 885,
+  "releaseCount": 886,
   "releases": [
     {
       "id": "mezco-5-points-batman-tas-series-2-batcycle",
@@ -4589,7 +4589,7 @@
       "lastSeen": "2026-12-23",
       "firstSeenByShelfLedger": "2026-12-02",
       "baseline": false,
-      "previousAvailability": "in-stock",
+      "previousAvailability": "out-of-stock",
       "availabilityChangedAt": "2026-12-23",
       "restockedAt": "2026-12-14"
     },
@@ -28402,6 +28402,54 @@
       "restockedAt": null
     },
     {
+      "id": "funko-94076",
+      "name": "Pop! & Buddy Doc Brown & Einstein (Glow) (Green Deco)",
+      "manufacturer": "Funko",
+      "makerKey": "funko",
+      "line": "Pop!",
+      "license": null,
+      "category": "vinyl-figure",
+      "sku": "94076",
+      "releaseDate": null,
+      "releaseWindow": null,
+      "preorderDate": null,
+      "arrivalDate": null,
+      "announcedDate": null,
+      "announcedBy": null,
+      "announcementKind": null,
+      "availability": "out-of-stock",
+      "price": 14.99,
+      "currency": "USD",
+      "limitedRunSize": null,
+      "exclusive": "Funko Shop exclusive",
+      "isReissue": false,
+      "onNewReleasesPage": true,
+      "sourceIds": [
+        "funko"
+      ],
+      "offers": [
+        {
+          "sourceId": "funko",
+          "seller": "Funko Shop",
+          "kind": "manufacturer",
+          "url": "https://funko.com/pop-buddy-doc-brown-einstein-glow-green-deco/94076.html",
+          "price": 14.99,
+          "currency": "USD",
+          "availability": "out-of-stock",
+          "listedDate": null,
+          "listingKind": null
+        }
+      ],
+      "url": "https://funko.com/pop-buddy-doc-brown-einstein-glow-green-deco/94076.html",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "firstSeenByShelfLedger": "2026-12-23",
+      "baseline": false,
+      "previousAvailability": null,
+      "availabilityChangedAt": null,
+      "restockedAt": null
+    },
+    {
       "id": "funko-96626",
       "name": "Pop! & Buddy Jack Skellington with Zero (Diamond)",
       "manufacturer": "Funko",
@@ -28543,6 +28591,54 @@
       "baseline": false,
       "previousAvailability": "pre-order",
       "availabilityChangedAt": "2026-12-11",
+      "restockedAt": null
+    },
+    {
+      "id": "funko-96602",
+      "name": "Pop! Adéwalé",
+      "manufacturer": "Funko",
+      "makerKey": "funko",
+      "line": "Pop!",
+      "license": null,
+      "category": "vinyl-figure",
+      "sku": "96602",
+      "releaseDate": null,
+      "releaseWindow": null,
+      "preorderDate": null,
+      "arrivalDate": null,
+      "announcedDate": null,
+      "announcedBy": null,
+      "announcementKind": null,
+      "availability": "in-stock",
+      "price": 14.99,
+      "currency": "USD",
+      "limitedRunSize": null,
+      "exclusive": null,
+      "isReissue": false,
+      "onNewReleasesPage": true,
+      "sourceIds": [
+        "funko"
+      ],
+      "offers": [
+        {
+          "sourceId": "funko",
+          "seller": "Funko Shop",
+          "kind": "manufacturer",
+          "url": "https://funko.com/pop-adewale/96602.html",
+          "price": 14.99,
+          "currency": "USD",
+          "availability": "in-stock",
+          "listedDate": null,
+          "listingKind": null
+        }
+      ],
+      "url": "https://funko.com/pop-adewale/96602.html",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "firstSeenByShelfLedger": "2026-12-23",
+      "baseline": false,
+      "previousAvailability": null,
+      "availabilityChangedAt": null,
       "restockedAt": null
     },
     {
@@ -28738,54 +28834,6 @@
       "restockedAt": null
     },
     {
-      "id": "funko-93405",
-      "name": "Pop! Art Covers Goku Genki-Dama",
-      "manufacturer": "Funko",
-      "makerKey": "funko",
-      "line": "Pop!",
-      "license": null,
-      "category": "vinyl-figure",
-      "sku": "93405",
-      "releaseDate": null,
-      "releaseWindow": null,
-      "preorderDate": null,
-      "arrivalDate": null,
-      "announcedDate": null,
-      "announcedBy": null,
-      "announcementKind": null,
-      "availability": "in-stock",
-      "price": 24.99,
-      "currency": "USD",
-      "limitedRunSize": null,
-      "exclusive": null,
-      "isReissue": false,
-      "onNewReleasesPage": true,
-      "sourceIds": [
-        "funko"
-      ],
-      "offers": [
-        {
-          "sourceId": "funko",
-          "seller": "Funko Shop",
-          "kind": "manufacturer",
-          "url": "https://funko.com/pop-art-covers-goku-genki-dama/93405.html",
-          "price": 24.99,
-          "currency": "USD",
-          "availability": "in-stock",
-          "listedDate": null,
-          "listingKind": null
-        }
-      ],
-      "url": "https://funko.com/pop-art-covers-goku-genki-dama/93405.html",
-      "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-23",
-      "firstSeenByShelfLedger": "2026-12-12",
-      "baseline": false,
-      "previousAvailability": "in-stock",
-      "availabilityChangedAt": null,
-      "restockedAt": null
-    },
-    {
       "id": "funko-96262",
       "name": "Pop! Blaidd the Half-Wolf",
       "manufacturer": "Funko",
@@ -28930,6 +28978,54 @@
       "restockedAt": null
     },
     {
+      "id": "funko-94720",
+      "name": "Pop! Choi Jong-in (Fire Magic)",
+      "manufacturer": "Funko",
+      "makerKey": "funko",
+      "line": "Pop!",
+      "license": null,
+      "category": "vinyl-figure",
+      "sku": "94720",
+      "releaseDate": null,
+      "releaseWindow": null,
+      "preorderDate": null,
+      "arrivalDate": null,
+      "announcedDate": null,
+      "announcedBy": null,
+      "announcementKind": null,
+      "availability": "in-stock",
+      "price": 14.99,
+      "currency": "USD",
+      "limitedRunSize": null,
+      "exclusive": "Funko Shop exclusive",
+      "isReissue": false,
+      "onNewReleasesPage": true,
+      "sourceIds": [
+        "funko"
+      ],
+      "offers": [
+        {
+          "sourceId": "funko",
+          "seller": "Funko Shop",
+          "kind": "manufacturer",
+          "url": "https://funko.com/pop-choi-jong-in-fire-magic/94720.html",
+          "price": 14.99,
+          "currency": "USD",
+          "availability": "in-stock",
+          "listedDate": null,
+          "listingKind": null
+        }
+      ],
+      "url": "https://funko.com/pop-choi-jong-in-fire-magic/94720.html",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "firstSeenByShelfLedger": "2026-12-23",
+      "baseline": false,
+      "previousAvailability": null,
+      "availabilityChangedAt": null,
+      "restockedAt": null
+    },
+    {
       "id": "funko-94790",
       "name": "Pop! Cooper Flagg (Black City Edition Jersey)",
       "manufacturer": "Funko",
@@ -29070,6 +29166,54 @@
       "firstSeenByShelfLedger": "2026-12-01",
       "baseline": false,
       "previousAvailability": "pre-order",
+      "availabilityChangedAt": null,
+      "restockedAt": null
+    },
+    {
+      "id": "funko-96603",
+      "name": "Pop! Edward Thatch",
+      "manufacturer": "Funko",
+      "makerKey": "funko",
+      "line": "Pop!",
+      "license": null,
+      "category": "vinyl-figure",
+      "sku": "96603",
+      "releaseDate": null,
+      "releaseWindow": null,
+      "preorderDate": null,
+      "arrivalDate": null,
+      "announcedDate": null,
+      "announcedBy": null,
+      "announcementKind": null,
+      "availability": "in-stock",
+      "price": 14.99,
+      "currency": "USD",
+      "limitedRunSize": null,
+      "exclusive": null,
+      "isReissue": false,
+      "onNewReleasesPage": true,
+      "sourceIds": [
+        "funko"
+      ],
+      "offers": [
+        {
+          "sourceId": "funko",
+          "seller": "Funko Shop",
+          "kind": "manufacturer",
+          "url": "https://funko.com/pop-edward-thatch/96603.html",
+          "price": 14.99,
+          "currency": "USD",
+          "availability": "in-stock",
+          "listedDate": null,
+          "listingKind": null
+        }
+      ],
+      "url": "https://funko.com/pop-edward-thatch/96603.html",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "firstSeenByShelfLedger": "2026-12-23",
+      "baseline": false,
+      "previousAvailability": null,
       "availabilityChangedAt": null,
       "restockedAt": null
     },
@@ -29554,54 +29698,6 @@
       "restockedAt": null
     },
     {
-      "id": "funko-94856",
-      "name": "Pop! Jayden Daniels (Burgundy & Gold Jersey)",
-      "manufacturer": "Funko",
-      "makerKey": "funko",
-      "line": "Pop!",
-      "license": null,
-      "category": "vinyl-figure",
-      "sku": "94856",
-      "releaseDate": null,
-      "releaseWindow": null,
-      "preorderDate": null,
-      "arrivalDate": null,
-      "announcedDate": null,
-      "announcedBy": null,
-      "announcementKind": null,
-      "availability": "in-stock",
-      "price": 14.99,
-      "currency": "USD",
-      "limitedRunSize": null,
-      "exclusive": "Funko Shop exclusive",
-      "isReissue": false,
-      "onNewReleasesPage": false,
-      "sourceIds": [
-        "funko"
-      ],
-      "offers": [
-        {
-          "sourceId": "funko",
-          "seller": "Funko Shop",
-          "kind": "manufacturer",
-          "url": "https://funko.com/pop-jayden-daniels-burgundy-gold-jersey/94856.html",
-          "price": 14.99,
-          "currency": "USD",
-          "availability": "in-stock",
-          "listedDate": null,
-          "listingKind": null
-        }
-      ],
-      "url": "https://funko.com/pop-jayden-daniels-burgundy-gold-jersey/94856.html",
-      "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-23",
-      "firstSeenByShelfLedger": "2026-12-05",
-      "baseline": false,
-      "previousAvailability": "in-stock",
-      "availabilityChangedAt": null,
-      "restockedAt": null
-    },
-    {
       "id": "funko-96761",
       "name": "Pop! Keldor",
       "manufacturer": "Funko",
@@ -29623,7 +29719,7 @@
       "limitedRunSize": null,
       "exclusive": "Funko Shop exclusive",
       "isReissue": false,
-      "onNewReleasesPage": true,
+      "onNewReleasesPage": false,
       "sourceIds": [
         "funko"
       ],
@@ -29665,7 +29761,7 @@
       "announcedDate": null,
       "announcedBy": null,
       "announcementKind": null,
-      "availability": "out-of-stock",
+      "availability": "in-stock",
       "price": 14.99,
       "currency": "USD",
       "limitedRunSize": null,
@@ -29683,7 +29779,7 @@
           "url": "https://funko.com/pop-kimi-antonelli-with-helmet/100096.html",
           "price": 14.99,
           "currency": "USD",
-          "availability": "out-of-stock",
+          "availability": "in-stock",
           "listedDate": null,
           "listingKind": null
         }
@@ -29694,8 +29790,8 @@
       "firstSeenByShelfLedger": "2026-12-10",
       "baseline": false,
       "previousAvailability": "out-of-stock",
-      "availabilityChangedAt": "2026-12-19",
-      "restockedAt": null
+      "availabilityChangedAt": "2026-12-23",
+      "restockedAt": "2026-12-23"
     },
     {
       "id": "funko-96263",
@@ -30178,6 +30274,54 @@
       "restockedAt": null
     },
     {
+      "id": "funko-96604",
+      "name": "Pop! Premium Edward Kenway",
+      "manufacturer": "Funko",
+      "makerKey": "funko",
+      "line": "Pop!",
+      "license": null,
+      "category": "vinyl-figure",
+      "sku": "96604",
+      "releaseDate": null,
+      "releaseWindow": null,
+      "preorderDate": null,
+      "arrivalDate": null,
+      "announcedDate": null,
+      "announcedBy": null,
+      "announcementKind": null,
+      "availability": "in-stock",
+      "price": 19.99,
+      "currency": "USD",
+      "limitedRunSize": null,
+      "exclusive": null,
+      "isReissue": false,
+      "onNewReleasesPage": true,
+      "sourceIds": [
+        "funko"
+      ],
+      "offers": [
+        {
+          "sourceId": "funko",
+          "seller": "Funko Shop",
+          "kind": "manufacturer",
+          "url": "https://funko.com/pop-premium-edward-kenway/96604.html",
+          "price": 19.99,
+          "currency": "USD",
+          "availability": "in-stock",
+          "listedDate": null,
+          "listingKind": null
+        }
+      ],
+      "url": "https://funko.com/pop-premium-edward-kenway/96604.html",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "firstSeenByShelfLedger": "2026-12-23",
+      "baseline": false,
+      "previousAvailability": null,
+      "availabilityChangedAt": null,
+      "restockedAt": null
+    },
+    {
       "id": "funko-95823",
       "name": "Pop! Premium Ozzy Osbourne Birmingham 2025",
       "manufacturer": "Funko",
@@ -30625,11 +30769,11 @@
       "announcedDate": null,
       "announcedBy": null,
       "announcementKind": null,
-      "availability": "in-stock",
+      "availability": "pre-order",
       "price": 14.99,
       "currency": "USD",
       "limitedRunSize": null,
-      "exclusive": "Funko Shop exclusive",
+      "exclusive": null,
       "isReissue": false,
       "onNewReleasesPage": false,
       "sourceIds": [
@@ -30643,7 +30787,7 @@
           "url": "https://funko.com/pop-rudo-with-chains/96831.html",
           "price": 14.99,
           "currency": "USD",
-          "availability": "in-stock",
+          "availability": "pre-order",
           "listedDate": null,
           "listingKind": null
         }
@@ -30654,7 +30798,7 @@
       "firstSeenByShelfLedger": "2026-12-05",
       "baseline": false,
       "previousAvailability": "in-stock",
-      "availabilityChangedAt": "2026-12-08",
+      "availabilityChangedAt": "2026-12-23",
       "restockedAt": null
     },
     {
@@ -30704,54 +30848,6 @@
       "previousAvailability": "pre-order",
       "availabilityChangedAt": null,
       "restockedAt": null
-    },
-    {
-      "id": "funko-96259",
-      "name": "Pop! Shovel Knight",
-      "manufacturer": "Funko",
-      "makerKey": "funko",
-      "line": "Pop!",
-      "license": null,
-      "category": "vinyl-figure",
-      "sku": "96259",
-      "releaseDate": null,
-      "releaseWindow": null,
-      "preorderDate": null,
-      "arrivalDate": null,
-      "announcedDate": null,
-      "announcedBy": null,
-      "announcementKind": null,
-      "availability": "in-stock",
-      "price": 14.99,
-      "currency": "USD",
-      "limitedRunSize": null,
-      "exclusive": null,
-      "isReissue": false,
-      "onNewReleasesPage": true,
-      "sourceIds": [
-        "funko"
-      ],
-      "offers": [
-        {
-          "sourceId": "funko",
-          "seller": "Funko Shop",
-          "kind": "manufacturer",
-          "url": "https://funko.com/pop-shovel-knight/96259.html",
-          "price": 14.99,
-          "currency": "USD",
-          "availability": "in-stock",
-          "listedDate": null,
-          "listingKind": null
-        }
-      ],
-      "url": "https://funko.com/pop-shovel-knight/96259.html",
-      "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-23",
-      "firstSeenByShelfLedger": "2026-12-12",
-      "baseline": false,
-      "previousAvailability": "in-stock",
-      "availabilityChangedAt": "2026-12-14",
-      "restockedAt": "2026-12-14"
     },
     {
       "id": "funko-94794",
@@ -30823,7 +30919,7 @@
       "limitedRunSize": null,
       "exclusive": "Funko Shop exclusive",
       "isReissue": false,
-      "onNewReleasesPage": true,
+      "onNewReleasesPage": false,
       "sourceIds": [
         "funko"
       ],
@@ -31088,54 +31184,6 @@
       "previousAvailability": "out-of-stock",
       "availabilityChangedAt": null,
       "restockedAt": null
-    },
-    {
-      "id": "funko-96260",
-      "name": "Pop! The Enchantress",
-      "manufacturer": "Funko",
-      "makerKey": "funko",
-      "line": "Pop!",
-      "license": null,
-      "category": "vinyl-figure",
-      "sku": "96260",
-      "releaseDate": null,
-      "releaseWindow": null,
-      "preorderDate": null,
-      "arrivalDate": null,
-      "announcedDate": null,
-      "announcedBy": null,
-      "announcementKind": null,
-      "availability": "in-stock",
-      "price": 14.99,
-      "currency": "USD",
-      "limitedRunSize": null,
-      "exclusive": null,
-      "isReissue": false,
-      "onNewReleasesPage": true,
-      "sourceIds": [
-        "funko"
-      ],
-      "offers": [
-        {
-          "sourceId": "funko",
-          "seller": "Funko Shop",
-          "kind": "manufacturer",
-          "url": "https://funko.com/pop-the-enchantress/96260.html",
-          "price": 14.99,
-          "currency": "USD",
-          "availability": "in-stock",
-          "listedDate": null,
-          "listingKind": null
-        }
-      ],
-      "url": "https://funko.com/pop-the-enchantress/96260.html",
-      "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-23",
-      "firstSeenByShelfLedger": "2026-12-12",
-      "baseline": false,
-      "previousAvailability": "in-stock",
-      "availabilityChangedAt": "2026-12-14",
-      "restockedAt": "2026-12-14"
     },
     {
       "id": "funko-95964",
